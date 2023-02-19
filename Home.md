@@ -1,7 +1,7 @@
 # Welcome to the TextRPG wiki(仕様書として使用)!
 ### index
-1. [Design(設計)](https://github.com/ZenryokuService/TextRPG/wiki/Home/_edit#design%E8%A8%AD%E8%A8%88)
-2. [Specification(仕様)](https://github.com/ZenryokuService/TextRPG/wiki/Home/_edit#specification%E4%BB%95%E6%A7%98)
+1. Design(設計)
+2. Specification(仕様)
 
 ## Design(設計)
 * [Main flow chart(テキストRPGのメイン処理フロー)](https://zenryokuservice.github.io/TextRPG/contents/b94dd1ecb320dbbb6eacb36f0e181409.html)
@@ -59,4 +59,5 @@
 * 文明
 * 文化
 ※IDでリンクさせる
+
 
