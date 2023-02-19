@@ -13,7 +13,6 @@
 「XXX」にはシーン番号が入る。
 
 ### 2.World.xmlには、世界観の定義を記述する。世界観の定義レベルは以下の通り
-※リンク先はWikipedia
 
 #### 国(これを基本単位にする)(Countryクラス))
 * 属する文明圏
@@ -29,6 +28,8 @@
 魔法(の類)の発動ロジック、効果、特性
 
 #### 文明(Civilzation(クラス)) ※Masterデータ
+※リンク先はWikipedia
+
 * 効果的な食料生産
 * [人口](https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%8F%A3)
 * [職業](https://ja.wikipedia.org/wiki/%E8%81%B7%E6%A5%AD)と[階級](https://ja.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E9%9A%8E%E7%B4%9A)の分化
@@ -40,6 +41,8 @@
 * 支配的な芸術様式
 
 #### [文化](https://ja.wikipedia.org/wiki/%E6%96%87%E5%8C%96)(Culture(クラス)) ※Masterデータ
+※リンク先はWikipedia
+
 * 思考
 * 感情
 * 衣
