@@ -1,4 +1,11 @@
 # Welcome to the TextRPG wiki(仕様書として使用)!
+プログラミングJava言語のみを使用して、テキストRPGを作成します。
+現状は、仕様作成を行っています。前回作成したものをリメイクする形ですが、ノンプログラマーのゲームブック作成者がテキストRPGを作成できるようなものにしたいと思っています。
+
+前回作成したコマンドプロンプト上の実行
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/fhvPlw1Jxzk/0.jpg)](https://www.youtube.com/watch?v=fhvPlw1Jxzk)
+
 ### index
 1. Design(設計)
 2. Specification(仕様)
