@@ -1,6 +1,11 @@
 # プレーヤーの使用する値を動的にする
 生命力(HP)などの値をConfig.xmlで定義。ユーザーがプレーヤーを作成する手順を仕組みとして定義できるようにする。
 
+## プレーヤーステータスを動的に生成する
+1. Config.xmlを読み込む
+2. Playerクラスをインスタンス化しConfig.xml定義をセット
+3. テキストRPGのゲームが開始される
+
 ## 標準的なプロパティに関して
 ※[ステータスの参考サイト](https://tvgame.fun/dragon-quest3/status.html)
 * HP(生命力・体力)を示す
@@ -15,6 +20,32 @@
 | うんのよさ | 敵からの状態異常にかかりにくくなる | LUK |
 | 攻撃力 | 力+武器+装飾品の合計値 | ATK |
 | 守備力 | 素早さ1/2+防具+装飾品の合計値 | DEF |
+| アイテム所持限度 | 所持することができるアイテムの数 | BPK |
+
+## サンプル
+```
+<?xml version="1.0"?>
+<!--
+ statusタグ：プレーヤーのステータスに使う項目
+ anomalyタグ：状態異常を示すのに使う項目
+ -->
+<class>
+    <config>
+        <status>
+            <id>HP</id>
+            <discrition>生命力・体力を表す。0になると戦闘不能</discrition>
+        </status>
+        <status>
+            <id>MP</id>
+            <discrition>魔法力・スキル実行力を表す。スキル・魔法を使用するときに使用する。</discrition>
+        </status>
+        <anomaly>
+            <id>POI</id>
+            <discrition>どくを受けたことを示す。毎ターンHPの10％ダメージを受ける。</discrition>
+        </anomaly>
+    </config>
+</class>
+```
 
 ※[ステータス異常の参考サイト](https://cour89.com/dq3/tips/anomaly.php)
 | ステータス異常 | 意味 | 記号 |
@@ -24,7 +55,3 @@
 | まひ | 行動できない | PRA |
 | しに | ゲームオーバー | - |
 
-## プレーヤーステータスを動的に生成する
-1. Config.xmlを読み込む
-2. Playerクラスをインスタンス化しConfig.xml定義をセット
-3. テキストRPGのゲームが開始される
