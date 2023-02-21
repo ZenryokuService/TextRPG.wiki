@@ -1,1 +1,0 @@
-# Job(MonsterType)に関して
