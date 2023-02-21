@@ -7,11 +7,11 @@
 * [Main flow chart(テキストRPGのメイン処理フロー)](https://zenryokuservice.github.io/TextRPG/contents/b94dd1ecb320dbbb6eacb36f0e181409.html)
 * [Class diagram(クラス図)](https://zenryokuservice.github.io/TextRPG/contents/a74bf0e3699da3f8e58beeb19b53e20a.html)
 * Load setting flow(設定ファイル読み込み)
- - * 世界観の設定読込(Worlds.xml)
- - * ゲーム周り(Config.xml):  HPなどの項目名の定義
- - * 計算式(Formulas.xml): 攻撃力＝(力 * (1.2 * 熟練度)) ＋武器攻撃力などを定義
- - * ルール(Rules.xml): 「HP０になったら死亡とする」などの定義
-* load story file(ストーリー(シーン定義)ファイルの読み込み)
+  - 世界観の設定読込([Worlds.xml](https://github.com/ZenryokuService/TextRPG/wiki/%E4%B8%96%E7%95%8C%E8%A6%B3%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF%E5%87%A6%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))  
+  - ゲーム周り([Config.xml](https://github.com/ZenryokuService/TextRPG/wiki/%E3%83%97%E3%83%AC%E3%83%BC%E3%83%A4%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)):  HPなどの項目名の定義
+  - 計算式([Formulas.xml](https://github.com/ZenryokuService/TextRPG/wiki/%E8%A8%88%E7%AE%97%E5%BC%8F%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)): 攻撃力＝(力 * (1.2 * 熟練度)) ＋武器攻撃力などを定義
+  - ルール([Rules.xml](https://github.com/ZenryokuService/TextRPG/wiki/%E3%83%AB%E3%83%BC%E3%83%AB%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6(Rule.xml))): 「HP０になったら死亡とする」などの定義
+* load story file([ストーリー(シーン定義)ファイル(Story_XXX.xml)](https://github.com/ZenryokuService/TextRPG/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)の読み込み)
 
 ## Specification(仕様)
 各設定ファイル(XML)を読み込み、設定クラスを生成する。
