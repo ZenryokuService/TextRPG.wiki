@@ -60,22 +60,67 @@
  statusタグ：プレーヤーのステータスに使う項目
  anomalyタグ：状態異常を示すのに使う項目
  -->
-<class>
-    <config>
-        <status>
-            <id>HP</id>
-            <discrition>生命力・体力を表す。0になると戦闘不能</discrition>
-        </status>
-        <status>
-            <id>MP</id>
-            <discrition>魔法力・スキル実行力を表す。スキル・魔法を使用するときに使用する。</discrition>
-        </status>
-        <anomaly>
-            <id>POI</id>
-            <discrition>どくを受けたことを示す。毎ターンHPの10％ダメージを受ける。</discrition>
-        </anomaly>
-    </config>
-</class>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<player>
+    <name>ゆうしゃ</name>
+    <sex>MAN</sex>
+    <status>
+        <key>HP</key>
+        <name>ヒットポイント</name>
+        <value>12</value>
+    </status>
+    <status>
+        <key>MP</key>
+        <name>マジックトポイント</name>
+        <value>12</value>
+    </status>
+    <status>
+        <key>POW</key>
+        <name>ちから</name>
+        <value>6</value>
+    </status>
+    <status>
+        <key>AGI</key>
+        <name>すばやさ</name>
+        <value>4</value>
+    </status>
+    <status>
+        <key>INT</key>
+        <name>かしこさ</name>
+        <value>1</value>
+    </status>
+    <status>
+        <key>LUK</key>
+        <name>うんのよさ</name>
+        <value>10</value>
+    </status>
+    <items>
+        <formula/>
+        <name>やくそう</name>
+    </items>
+    <items>
+        <formula/>
+        <name>どくそう</name>
+    </items>
+    <items>
+        <formula/>
+        <name>プロテイン</name>
+    </items>
+    <state>
+        <key>Normal</key>
+    </state>
+    <wepon>
+        <formula/>
+        <name>どうのつるぎ</name>
+        <value>12</value>
+    </wepon>
+    <armor>
+        <formula/>
+        <name>どうのよろい</name>
+        <value>7</value>
+    </armor>
+</player>
+
 ```
 
 ※[ステータス異常の参考サイト](https://cour89.com/dq3/tips/anomaly.php)
