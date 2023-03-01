@@ -1,5 +1,6 @@
 # プレーヤーの使用する値を動的にする
 生命力(HP)などの値をConfig.xmlで定義。ユーザーがプレーヤーを作成する手順を仕組みとして定義できるようにする。
+[プレーヤーの定義](https://github.com/ZenryokuService/TextRPG/blob/master/config/Player.xml)は別個行う。
 
 ## プレーヤーステータスを動的に生成する
 1. Config.xmlを読み込む
@@ -54,6 +55,7 @@
 | 獣人族 | 生物の種族 | BHN |
 
 ## サンプル
+あくまでも、項目をセットする。
 ```
 <?xml version="1.0"?>
 <!--
