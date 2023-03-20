@@ -19,6 +19,7 @@
   - 計算式([Formulas.xml](https://github.com/ZenryokuService/TextRPG/wiki/%E8%A8%88%E7%AE%97%E5%BC%8F%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)): 攻撃力＝(力 * (1.2 * 熟練度)) ＋武器攻撃力などを定義
   - ルール([Rules.xml](https://github.com/ZenryokuService/TextRPG/wiki/%E3%83%AB%E3%83%BC%E3%83%AB%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6(Rule.xml))): 「HP０になったら死亡とする」などの定義
 * load story file([ストーリー(シーン定義)ファイル(Story_XXX.xml)](https://github.com/ZenryokuService/TextRPG/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)の読み込み)
+* load items(contains wepons, armors)(アイテム(武器・防具)定義ファイル([Items.xml](https://github.com/ZenryokuService/TextRPG/blob/main/config/Items.xml))
 
 ## Specification(仕様)
 各設定ファイル(XML)を読み込み、設定クラスを生成する。
@@ -29,7 +30,6 @@
 <discription>./details/XXX.txt</discription>
 ```
 また、**「プレーヤーを選択する」「プレーヤーを生成する」どちらも実行することができる**ようにする。
-
 
 ### 設定ファイル読み込み
 設定ファイルを読み込み、設定クラスを生成する。
@@ -86,16 +86,32 @@
 * 文化
 ※IDでリンクさせる
 
-### 3. [ゲーム周り(Config.xml)](https://github.com/ZenryokuService/TextRPG/wiki/%E3%83%97%E3%83%AC%E3%83%BC%E3%83%A4%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%81%AB%E9%96%A2%E3%81%97%E3%81%A6)
+### 2. [ゲーム周り(Config.xml)](https://github.com/ZenryokuService/TextRPG/blob/main/config/Config.xml)
 ゲームで使用する項目名、記号の定義
 
+※一部抜粋
 | 項目名 | 意味 | 説明 | 記号 |
 | ------ | --- | ---- | ---- |
 | HP | 生命力・体力 | これが０になるとゲームオーバー | HP |
 | MP | マジックポイント | これを使用して技・魔法などを発動 | MP |
 | その他 | 別途定義 | Config.xml参照 | - |
 
-### 4. [計算式(Formulas.xml)](https://github.com/ZenryokuService/TextRPG/wiki/%E8%A8%88%E7%AE%97%E5%BC%8F%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+通貨に関しては、デフォルトの通貨はvalue=0とする
+```
+    <!-- 通貨単位「ニギ」がデフォルトで使用される -->
+    <money>
+        <key>NIG</key>
+        <name>ニギ</name>
+        <value>0</value>
+    </money>
+    <money>
+        <key>GLD</key>
+        <name>ゴールド</name>
+        <value>1</value>
+    </money>
+```
+
+### 3. [計算式(Formulas.xml)](https://github.com/ZenryokuService/TextRPG/wiki/%E8%A8%88%E7%AE%97%E5%BC%8F%E3%81%AE%E5%AE%9A%E7%BE%A9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 | 項目名 | 意味 | 説明 | 記号 |
 | ------ | --- | ---- | ---- |
